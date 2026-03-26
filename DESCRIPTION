@@ -1,0 +1,30 @@
+Package: vg250tools
+Title: Tools for Working with BKG VG250 Administrative Boundaries relevant for BeKiGeKi in Thuringia
+Version: 0.0.0.9000
+Authors@R: 
+    person("Toni", "Wöhrl", 
+           role = c("aut", "cre"))
+Description: Helper functions to download, unzip, read and visualise 
+    the BKG 'Verwaltungsgebiete 1:250 000 (VG250)' datasets, including
+    extraction of Thuringia subsets and animated overlays over time.
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
+Depends:
+    R (>= 4.1.0)
+Imports:
+    rvest,
+    stringr,
+    purrr,
+    dplyr,
+    tibble,
+    sf,
+    ggplot2,
+    magick
+Suggests:
+    units,
+    rmarkdown,
+    knitr
+Config/testthat/edition: 3

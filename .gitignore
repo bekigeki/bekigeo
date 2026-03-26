@@ -1,0 +1,75 @@
+# R session files
+.Rhistory
+.Rapp.history
+.RData
+.Ruserdata
+
+# RStudio
+.Rproj.user/
+*.Rproj
+
+# VS Code
+.vscode/
+
+# MacOS / Windows cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Package build artifacts
+.Rcheck/
+# R session files
+.Rhistory
+.Rapp.history
+.RData
+.Ruserdata
+
+# RStudio
+.Rproj.user/
+*.Rproj
+
+# VS Code
+.vscode/
+
+# MacOS / Windows cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Package build artifacts
+.Rcheck/
+.Rbuildignore
+*.tar.gz
+*.Rcheck/
+src/*.o
+src/*.so
+src/*.dll
+
+# Documentation
+inst/doc/
+doc/
+vignettes/*.html
+vignettes/*.pdf
+
+# renv / packrat (if used)
+renv/library/
+renv/staging/
+packrat/lib*/
+packrat/src/
+
+# Project‑specific data/output
+data-raw/
+data-raw/*
+vg250*/        # adjust to any large data dirs if needed
+figs/
+fig/
+output/
+cache/
+*.rds
+*.RDS
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+*~
