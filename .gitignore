@@ -63,6 +63,7 @@ data-raw/*
 vg250*/        # adjust to any large data dirs if needed
 figs/
 fig/
+man/figures/*
 output/
 cache/
 *.rds
